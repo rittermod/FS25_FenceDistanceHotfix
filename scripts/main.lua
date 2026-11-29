@@ -29,8 +29,7 @@ source(modDirectory .. "scripts/rmlib/RmVersion.lua")
 local Ver = RmVersion.forMod(g_currentModName, Log)
 Log:info("Build: %s", Ver:describe())
 -- DEBUG unless this is a released stable version (>= 1.0.0.0 with no -dev suffix), so a
--- new mod at 0.0.x.x logs verbosely without anyone remembering to switch it on. Version
--- tiers, NOT the build helper's --release-type flag.
+-- new mod at 0.0.x.x logs verbosely without anyone remembering to switch it on.
 Ver:applyBuildLogLevel()
 -- Log:setLevel(RmLogging.LOG_LEVEL.DEBUG) -- Manual override of log level
 
