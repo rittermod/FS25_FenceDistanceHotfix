@@ -39,12 +39,3 @@ Ver:applyBuildLogLevel()
 -- =============================================================================
 
 source(modDirectory .. "scripts/RmFenceDistanceHotfix.lua")
-
--- =============================================================================
--- TESTING (conditional - tests are excluded from release builds)
--- =============================================================================
-
-local testRunnerPath = modDirectory .. "scripts/tests/RmTestRunner.lua"
-if fileExists(testRunnerPath) then
-    source(testRunnerPath)
-end
